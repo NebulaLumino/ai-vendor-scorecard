@@ -24,6 +24,14 @@ export default function VendorScorecard() {
     setLoading(false);
   };
 
+  const placeholder = `Vendor: Acme Logistics
+Contract value: $50,000/year
+On-time delivery: 88% (last 6 months)
+Quality issues: 3 incidents
+Communication rating: 4/5
+SLA breaches: 1 (response time)
+Notes: Good relationship, slight delays in Q3`;
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-gray-950 to-gray-900 text-white font-sans">
       <header className="border-b border-white/10">
@@ -44,7 +52,7 @@ export default function VendorScorecard() {
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="Vendor: Acme Logistics&#10;Contract value: $50,000/year&#10;On-time delivery: 88% (last 6 months)&#10;Quality issues: 3 incidents&#10;Communication rating: 4/5&#10;SLA breaches: 1 (response time)&#10;Notes: Good relationship, slight delays in Q3..."
+            placeholder={placeholder}
             className="w-full h-52 bg-white/5 border border-white/10 rounded-xl p-4 text-sm text-white placeholder-gray-500 resize-none focus:outline-none focus:border-amber-500 focus:ring-1 focus:ring-amber-500"
           />
           <div className="flex items-center justify-between">
